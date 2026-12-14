@@ -14,6 +14,12 @@
 | [xun_xian.py](xun_xian.py) | 自动巡线模块,采用 P 比例控制算法沿黑线行驶,支持按钮启停和舵机控制 |
 | [yao_cao_zuo.py](yao_cao_zuo.py) | 蓝牙手柄遥控模块,通过 PS 手柄摇杆实时控制小车运动 |
 
+部分功能：
+
+https://github.com/user-attachments/assets/acf3ed4c-fdc9-4b4e-b78f-537a95cb2c51
+
+https://github.com/user-attachments/assets/53df850f-996c-4d7e-95db-110d1a1a8a3f
+
 ## 硬件清单
 
 - **主控板**:Raspberry Pi(树莓派)
